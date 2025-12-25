@@ -7,7 +7,7 @@ import {
 } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = process.env.REACT_APP_API_BASE_URL;
 
 // ---------- MAIN APP ----------
 function App() {
